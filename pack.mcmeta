@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "description": "Amethyst Pickaxe - breaks a 3x3 vertical plane around the block you mine",
+    "min_format": [107, 1],
+    "max_format": 999999
+  }
+}

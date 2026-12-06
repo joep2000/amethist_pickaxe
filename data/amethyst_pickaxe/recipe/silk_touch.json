@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "amethyst_pickaxe",
+  "pattern": [
+    "ANA",
+    " S ",
+    "GSG"
+  ],
+  "key": {
+    "A": "minecraft:amethyst_shard",
+    "N": "minecraft:netherite_ingot",
+    "S": "minecraft:stick",
+    "G": "minecraft:emerald"
+  },
+  "result": {
+    "id": "minecraft:netherite_pickaxe",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "amethyst_pickaxe": true
+      },
+      "minecraft:item_name": {
+        "text": "Amethyst Pickaxe",
+        "color": "light_purple",
+        "italic": false
+      },
+      "minecraft:custom_name": {
+        "text": "Amethyst Pickaxe",
+        "color": "light_purple",
+        "italic": false
+      },
+      "minecraft:lore": [
+        { "text": "Breaks a 3x3 vertical plane", "color": "gray", "italic": false },
+        { "text": "Silk Touch", "color": "gray", "italic": false }
+      ],
+      "minecraft:enchantments": {
+        "minecraft:efficiency": 5,
+        "minecraft:silk_touch": 1,
+        "minecraft:unbreaking": 3,
+        "minecraft:mending": 1
+      }
+    }
+  }
+}
